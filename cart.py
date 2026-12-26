@@ -10,7 +10,7 @@ def total_price(cart, prices):
     total = 0
     for name, qty in cart.items():
         total += prices[name] * qty
-    return round(total, 2)
+    return round(total, 1)
 
 
 def item_count(cart):
